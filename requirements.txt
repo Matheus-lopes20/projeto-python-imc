@@ -1,0 +1,2 @@
+# Dependências do projeto
+# Tkinter já vem instalado por padrão com o Python
